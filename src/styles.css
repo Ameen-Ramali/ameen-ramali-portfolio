@@ -725,3 +725,61 @@ button {
     animation: none;
   }
 }
+
+/* ===== Creative work section ===== */
+.creative-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.creative-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 28px;
+  background: rgba(255, 255, 255, 0.02);
+  transition:
+    transform 0.2s,
+    border-color 0.2s;
+}
+.creative-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(167, 139, 250, 0.45);
+}
+.creative-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+.creative-top .skill-icon {
+  margin: 0;
+}
+.creative-platform {
+  font:
+    500 0.65rem "DM Mono",
+    monospace;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.creative-card h3 {
+  font: 600 1.35rem "Space Grotesk";
+  margin: 0 0 8px;
+}
+.creative-card .body-copy {
+  margin: 0;
+}
+.creative-card .tags {
+  margin-bottom: 22px;
+}
+.creative-btn {
+  margin-top: auto;
+  align-self: flex-start;
+}
+@media (max-width: 900px) {
+  .creative-grid {
+    grid-template-columns: 1fr;
+  }
+}

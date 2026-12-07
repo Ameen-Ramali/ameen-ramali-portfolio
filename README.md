@@ -1,6 +1,6 @@
 # Ameen Ramali — Developer Portfolio
 
-A responsive personal portfolio built with React and Vite. It includes About, Projects, Skills, Resume, and Contact sections.
+A responsive personal portfolio built with React and Vite. It includes About, Projects, Creative Work (YouTube, Behance and ArtStation portfolios), Skills, Resume, and Contact sections.
 
 ## Requirements
 - Node.js (LTS recommended)

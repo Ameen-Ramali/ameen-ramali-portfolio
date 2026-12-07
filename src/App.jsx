@@ -1,5 +1,5 @@
 import React, { Suspense, lazy } from 'react'
-import { ArrowDown, ArrowUpRight, Github, Linkedin, Mail, Menu, Code2, Palette, Database, Smartphone, Download, ExternalLink } from 'lucide-react'
+import { ArrowDown, ArrowUpRight, Github, Linkedin, Mail, Menu, Code2, Palette, Database, Smartphone, Download, ExternalLink, Clapperboard, PenTool, Box, Youtube } from 'lucide-react'
 
 const Contact = lazy(() => import('./components/Contact.jsx'))
 
@@ -31,6 +31,36 @@ const projects = [
   }
 ]
 
+const creativeWork = [
+  {
+    icon: Clapperboard,
+    title: 'Video Editing & VFX',
+    platform: 'YouTube',
+    description: 'A playlist of my three video projects: a Premiere Pro showreel, an After Effects showreel featuring rotoscoping, object and wire removal and compositing, and The House of the Haunting, a horror trailer I cut, paced and sound-designed.',
+    tools: ['Premiere Pro', 'After Effects', 'Rotoscoping', 'Compositing'],
+    link: 'https://www.youtube.com/playlist?list=PLWaguOU8Uakg',
+    cta: 'Watch showreel'
+  },
+  {
+    icon: PenTool,
+    title: 'Graphic Design',
+    platform: 'Behance',
+    description: 'My graphic design portfolio, showing how I use layout, typography and colour to communicate ideas visually.',
+    tools: ['Layout', 'Typography', 'Visual design'],
+    link: 'https://www.behance.net/ameenramali1',
+    cta: 'View on Behance'
+  },
+  {
+    icon: Box,
+    title: '3D Art',
+    platform: 'ArtStation',
+    description: 'My 3D work, from modelling to texturing, lighting and final renders.',
+    tools: ['Blender', 'Maya', 'Substance Painter'],
+    link: 'https://www.artstation.com/ameenramali99',
+    cta: 'View on ArtStation'
+  }
+]
+
 const skills = [
   { icon: Code2, name: 'Frontend', items: 'HTML · CSS · JavaScript · React · Bootstrap' },
   { icon: Database, name: 'Backend & Data', items: 'Python · Flask · REST APIs · MongoDB · MySQL' },
@@ -40,7 +70,7 @@ const skills = [
 
 function Header() {
   const [open, setOpen] = React.useState(false)
-  const links = ['About', 'Projects', 'Skills', 'Resume', 'Contact']
+  const links = ['About', 'Projects', 'Creative', 'Skills', 'Resume', 'Contact']
   return <header className="header">
     <a className="logo" href="#home">dev<span>.</span>folio</a>
     <button className="menu-toggle" aria-label="Toggle navigation" onClick={() => setOpen(!open)}><Menu size={22}/></button>
@@ -64,6 +94,7 @@ function Hero() {
       <div className="hero-socials">
         <a href="https://github.com/100TAlaRic99" target="_blank" rel="noreferrer" aria-label="GitHub"><Github size={19}/></a>
         <a href="https://www.linkedin.com/in/ameen-ramali" target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin size={19}/></a>
+        <a href="https://www.youtube.com/playlist?list=PLWaguOU8Uakg" target="_blank" rel="noreferrer" aria-label="YouTube showreel"><Youtube size={19}/></a>
         <a href="mailto:ameenramali@hotmail.com" aria-label="Email"><Mail size={19}/></a>
       </div>
     </div>
@@ -120,16 +151,29 @@ function Projects() {
   </section>
 }
 
+function Creative() {
+  return <section className="section creative" id="creative">
+    <SectionHeading label="03 — CREATIVE WORK" title={<>Beyond <span>code.</span></>} subtitle="Alongside development, I work in video editing, VFX, graphic design and 3D. Each portfolio below opens on its own platform."/>
+    <div className="creative-grid">{creativeWork.map(({icon: Icon, title, platform, description, tools, link, cta}) => <article className="creative-card" key={title}>
+      <div className="creative-top"><div className="skill-icon"><Icon size={22}/></div><span className="creative-platform">{platform}</span></div>
+      <h3>{title}</h3>
+      <p className="body-copy">{description}</p>
+      <div className="tags">{tools.map(t => <span key={t}>{t}</span>)}</div>
+      <a className="project-btn project-btn-live creative-btn" href={link} target="_blank" rel="noreferrer">{cta} <ExternalLink size={15}/></a>
+    </article>)}</div>
+  </section>
+}
+
 function Skills() {
   return <section className="section skills" id="skills">
-    <SectionHeading label="03 — TOOLKIT" title={<>Skills & <span>technologies.</span></>} subtitle="Tools and technologies I'm using to design, build, and improve digital products."/>
+    <SectionHeading label="04 — TOOLKIT" title={<>Skills & <span>technologies.</span></>} subtitle="Tools and technologies I'm using to design, build, and improve digital products."/>
     <div className="skills-grid">{skills.map(({icon: Icon, name, items}) => <article className="skill-card" key={name}><div className="skill-icon"><Icon size={22}/></div><h3>{name}</h3><p>{items}</p></article>)}</div>
   </section>
 }
 
 function Resume() {
   return <section className="section resume" id="resume">
-    <div className="resume-panel"><div><p className="eyebrow">04 — EXPERIENCE & EDUCATION</p><h2>Want the full<br/><span>picture?</span></h2><p className="body-copy">Download my resume to learn more about my education, technical skills, and project experience.</p></div>
+    <div className="resume-panel"><div><p className="eyebrow">05 — EXPERIENCE & EDUCATION</p><h2>Want the full<br/><span>picture?</span></h2><p className="body-copy">Download my resume to learn more about my education, technical skills, and project experience.</p></div>
       <a className="button button-primary" href="/Ameen-Ramali-Resume.pdf" download="Ameen-Ramali-Resume.pdf"><Download size={17}/> Download resume</a>
     </div>
   </section>
@@ -140,5 +184,5 @@ function Footer() {
 }
 
 export default function App() {
-  return <><Header/><main><Hero/><About/><Projects/><Skills/><Resume/><Suspense fallback={<section className="section"><p>Loading contact section…</p></section>}><Contact/></Suspense></main><Footer/></>
+  return <><Header/><main><Hero/><About/><Projects/><Creative/><Skills/><Resume/><Suspense fallback={<section className="section"><p>Loading contact section…</p></section>}><Contact/></Suspense></main><Footer/></>
 }
