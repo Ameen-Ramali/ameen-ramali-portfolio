@@ -774,9 +774,11 @@ button {
 .creative-card .tags {
   margin-bottom: 22px;
 }
-.creative-btn {
+.creative-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
   margin-top: auto;
-  align-self: flex-start;
 }
 @media (max-width: 900px) {
   .creative-grid {
