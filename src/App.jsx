@@ -48,8 +48,7 @@ const creativeWork = [
     description: 'Seven design projects: product advertisements for SHOCK speakers and headphones, a perfume campaign, a Drummers Academy poster, a fashion sale campaign, social media posts and a typographic word-art portrait.',
     tools: ['Advertising', 'Poster design', 'Social media', 'Typography'],
     link: 'https://www.behance.net/ameenramali1',
-    cta: 'View on Behance',
-    proof: { label: 'Certificate', link: '/Ameen-Ramali-Graphic-Design-Certificate.pdf' }
+    cta: 'View on Behance'
   },
   {
     icon: Box,
@@ -65,7 +64,7 @@ const creativeWork = [
 const skills = [
   { icon: Code2, name: 'Frontend', items: 'HTML · CSS · JavaScript · React · Bootstrap' },
   { icon: Database, name: 'Backend & Data', items: 'Python · Flask · REST APIs · MongoDB · MySQL' },
-  { icon: Palette, name: 'Creative tools', items: 'Adobe Photoshop · Canva · Blender · Maya · Substance Painter' },
+  { icon: Palette, name: 'Creative tools', items: 'Adobe Photoshop · Canva · Blender · Maya · Substance Painter', proof: { label: 'Canva certificate', link: '/Ameen-Ramali-Graphic-Design-Certificate.pdf' } },
   { icon: Smartphone, name: 'Workflow', items: 'Git · GitHub · VS Code · Responsive design' }
 ]
 
@@ -155,13 +154,12 @@ function Projects() {
 function Creative() {
   return <section className="section creative" id="creative">
     <SectionHeading label="03 — CREATIVE WORK" title={<>Beyond <span>code.</span></>} subtitle="Alongside development, I work in video editing, VFX, graphic design and 3D. Each portfolio below opens on its own platform."/>
-    <div className="creative-grid">{creativeWork.map(({icon: Icon, title, platform, description, tools, link, cta, proof}) => <article className="creative-card" key={title}>
+    <div className="creative-grid">{creativeWork.map(({icon: Icon, title, platform, description, tools, link, cta}) => <article className="creative-card" key={title}>
       <div className="creative-top"><div className="skill-icon"><Icon size={22}/></div><span className="creative-platform">{platform}</span></div>
       <h3>{title}</h3>
       <p className="body-copy">{description}</p>
       <div className="tags">{tools.map(t => <span key={t}>{t}</span>)}</div>
-      <div className="creative-actions"><a className="project-btn project-btn-live" href={link} target="_blank" rel="noreferrer">{cta} <ExternalLink size={15}/></a>
-        {proof && <a className="project-btn" href={proof.link} target="_blank" rel="noreferrer"><FileText size={15}/> {proof.label}</a>}</div>
+      <div className="creative-actions"><a className="project-btn project-btn-live" href={link} target="_blank" rel="noreferrer">{cta} <ExternalLink size={15}/></a></div>
     </article>)}</div>
   </section>
 }
@@ -169,7 +167,7 @@ function Creative() {
 function Skills() {
   return <section className="section skills" id="skills">
     <SectionHeading label="04 — TOOLKIT" title={<>Skills & <span>technologies.</span></>} subtitle="Tools and technologies I'm using to design, build, and improve digital products."/>
-    <div className="skills-grid">{skills.map(({icon: Icon, name, items}) => <article className="skill-card" key={name}><div className="skill-icon"><Icon size={22}/></div><h3>{name}</h3><p>{items}</p></article>)}</div>
+    <div className="skills-grid">{skills.map(({icon: Icon, name, items, proof}) => <article className="skill-card" key={name}><div className="skill-icon"><Icon size={22}/></div><h3>{name}</h3><p>{items}</p>{proof && <a className="project-btn skill-proof" href={proof.link} target="_blank" rel="noreferrer"><FileText size={15}/> {proof.label}</a>}</article>)}</div>
   </section>
 }
 
