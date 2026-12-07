@@ -64,7 +64,7 @@ const creativeWork = [
 const skills = [
   { icon: Code2, name: 'Frontend', items: 'HTML · CSS · JavaScript · React · Bootstrap' },
   { icon: Database, name: 'Backend & Data', items: 'Python · Flask · REST APIs · MongoDB · MySQL' },
-  { icon: Palette, name: 'Creative tools', items: 'Figma · Blender · Maya · Substance Painter' },
+  { icon: Palette, name: 'Creative tools', items: 'Adobe Photoshop · Canva · Blender · Maya · Substance Painter' },
   { icon: Smartphone, name: 'Workflow', items: 'Git · GitHub · VS Code · Responsive design' }
 ]
 
