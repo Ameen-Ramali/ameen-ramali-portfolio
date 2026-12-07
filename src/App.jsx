@@ -45,8 +45,8 @@ const creativeWork = [
     icon: PenTool,
     title: 'Graphic Design',
     platform: 'Behance',
-    description: 'My graphic design portfolio, showing how I use layout, typography and colour to communicate ideas visually.',
-    tools: ['Layout', 'Typography', 'Visual design'],
+    description: 'Seven design projects: product advertisements for SHOCK speakers and headphones, a perfume campaign, a Drummers Academy poster, a fashion sale campaign, social media posts and a typographic word-art portrait.',
+    tools: ['Advertising', 'Poster design', 'Social media', 'Typography'],
     link: 'https://www.behance.net/ameenramali1',
     cta: 'View on Behance'
   },
@@ -54,8 +54,8 @@ const creativeWork = [
     icon: Box,
     title: '3D Art',
     platform: 'ArtStation',
-    description: 'My 3D work, from modelling to texturing, lighting and final renders.',
-    tools: ['Blender', 'Maya', 'Substance Painter'],
+    description: 'Three 3D models: a traditional coastal fishing boat, an antique flintlock blunderbuss game asset and a payphone. They focus on hard-surface modelling, UV unwrapping and realistic, aged texturing.',
+    tools: ['Maya', 'Blender', 'Substance Painter', 'Hard-surface'],
     link: 'https://www.artstation.com/ameenramali99',
     cta: 'View on ArtStation'
   }
