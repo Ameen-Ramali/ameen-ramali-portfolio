@@ -36,7 +36,7 @@ const creativeWork = [
     icon: Clapperboard,
     title: 'Video Editing & VFX',
     platform: 'YouTube',
-    description: 'A playlist of my three video projects: a Premiere Pro showreel, an After Effects showreel featuring rotoscoping, object and wire removal and compositing, and The House of the Haunting, a horror trailer I cut, paced and sound-designed.',
+    description: 'Showreels and trailer edits in Premiere Pro and After Effects, covering cutting, pacing and sound design along with VFX such as rotoscoping, clean-up and compositing.',
     tools: ['Premiere Pro', 'After Effects', 'Rotoscoping', 'Compositing'],
     link: 'https://www.youtube.com/playlist?list=PLWaguOU8Uakg',
     cta: 'Watch showreel'
@@ -45,7 +45,7 @@ const creativeWork = [
     icon: PenTool,
     title: 'Graphic Design',
     platform: 'Behance',
-    description: 'Seven design projects: product advertisements for SHOCK speakers and headphones, a perfume campaign, a Drummers Academy poster, a fashion sale campaign, social media posts and a typographic word-art portrait.',
+    description: 'Advertising, poster and social media designs created in Photoshop, built around clear layout, strong typography and colour.',
     tools: ['Advertising', 'Poster design', 'Social media', 'Typography'],
     link: 'https://www.behance.net/ameenramali1',
     cta: 'View on Behance'
@@ -54,7 +54,7 @@ const creativeWork = [
     icon: Box,
     title: '3D Art',
     platform: 'ArtStation',
-    description: 'Three 3D models: a traditional coastal fishing boat, an antique flintlock blunderbuss game asset and a payphone. They focus on hard-surface modelling, UV unwrapping and realistic, aged texturing.',
+    description: 'Hard-surface 3D models taken from modelling and UV unwrapping through to realistic texturing and final renders.',
     tools: ['Maya', 'Blender', 'Substance Painter', 'Hard-surface'],
     link: 'https://www.artstation.com/ameenramali99',
     cta: 'View on ArtStation'
