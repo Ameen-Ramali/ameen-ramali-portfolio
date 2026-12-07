@@ -10,7 +10,7 @@ const projects = [
     type: 'AI / Full-stack application',
     description: 'An NLP-based application that analyzes user-submitted text, identifies sentiment and emotion, and organizes conversation history.',
     stack: ['Python', 'Flask', 'React', 'MongoDB'],
-    link: 'https://github.com/100TAlaRic99/COMPLETE--FRONTEND-BACKEND-SDS',
+    link: 'https://github.com/Ameen-Ramali/COMPLETE--FRONTEND-BACKEND-SDS',
     live: 'https://complete-frontend-backend-sds.vercel.app/login'
   },
   {
@@ -19,7 +19,7 @@ const projects = [
     type: 'Food delivery interface',
     description: 'A responsive food delivery web application with cart, login, signup, and home pages, built around clear, user-friendly navigation.',
     stack: ['HTML', 'CSS', 'JavaScript'],
-    link: 'https://github.com/100TAlaRic99/BiteBox'
+    link: 'https://github.com/Ameen-Ramali/BiteBox'
   },
   {
     number: '03',
@@ -27,7 +27,7 @@ const projects = [
     type: 'Frontend project',
     description: 'A responsive free e-book library website with book browsing, navigation, and testimonials in a clean, user-friendly interface.',
     stack: ['HTML', 'CSS', 'JavaScript'],
-    link: 'https://github.com/100TAlaRic99/Free-E-Book-Library'
+    link: 'https://github.com/Ameen-Ramali/Free-E-Book-Library'
   }
 ]
 
@@ -92,7 +92,7 @@ function Hero() {
         <a className="text-link" href="#contact">Get in touch <ArrowDown size={15}/></a>
       </div>
       <div className="hero-socials">
-        <a href="https://github.com/100TAlaRic99" target="_blank" rel="noreferrer" aria-label="GitHub"><Github size={19}/></a>
+        <a href="https://github.com/Ameen-Ramali" target="_blank" rel="noreferrer" aria-label="GitHub"><Github size={19}/></a>
         <a href="https://www.linkedin.com/in/ameen-ramali" target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin size={19}/></a>
         <a href="https://www.youtube.com/playlist?list=PLWaguOU8Uakg" target="_blank" rel="noreferrer" aria-label="YouTube showreel"><Youtube size={19}/></a>
         <a href="mailto:ameenramali@hotmail.com" aria-label="Email"><Mail size={19}/></a>

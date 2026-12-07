@@ -50,7 +50,7 @@ git init
 git add .
 git commit -m "Build responsive React portfolio"
 git branch -M main
-git remote add origin https://github.com/100TAlaRic99/ameen-ramali-portfolio.git
+git remote add origin https://github.com/Ameen-Ramali/ameen-ramali-portfolio.git
 git push -u origin main
 ```
 
